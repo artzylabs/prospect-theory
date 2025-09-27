@@ -1,4 +1,4 @@
-# Prospect Theory — Week 1 Build  
+# Prospect Theory
 
 This project is exploring human decision-making through the **Prospect Theory value function** (Kahneman & Tversky) with **loss aversion** and curvature for gains and losses.  
 
